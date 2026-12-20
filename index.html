@@ -982,11 +982,11 @@ function miniStamp(i){const D=PC,H='#fffdf8',k=i%4;let n;
  return D.svg(40,46,n)}
 async function openMB(){if(!mb.open)mb.showModal();const L=$('letters');
  const note=t=>{L.textContent='';const p=document.createElement('p');p.className='note';p.textContent=t;L.appendChild(p)};
- $('mbn').textContent=API_URL?'Letters from everyone, newest first.':'Demo mode: letters are only saved in this browser until the AWS API is connected.';
+ $('mbn').textContent='Letters from everyone, newest first.';
  note('Opening the post box...');
  try{const a=await fetchLetters();
   if(!a.length){note('No letters yet. Be the first to write one at the post office!');return}
-  $('mbn').textContent=(API_URL?'':'Demo mode (saved only in this browser). ')+a.length+(a.length===1?' letter':' letters')+' from everyone, newest first.';
+  $('mbn').textContent=a.length+(a.length===1?' letter':' letters')+' from everyone, newest first.';
   L.textContent='';
   a.forEach((x,i)=>{const d=document.createElement('article'),st=document.createElement('div'),h=document.createElement('h3'),p=document.createElement('p'),m=document.createElement('small');
    d.className='lt';d.style.setProperty('--r',(((i*37)%7)-3)*.35+'deg');st.className='ms';st.innerHTML=miniStamp(i);

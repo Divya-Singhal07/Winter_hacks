@@ -1,0 +1,14 @@
+{
+  "name": "somewhere-in-december-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.900.0",
+    "@aws-sdk/lib-dynamodb": "^3.900.0",
+    "bad-words": "^3.0.4"
+  }
+}
