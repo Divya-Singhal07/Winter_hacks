@@ -10,6 +10,18 @@ The idea is simple: Christmas is about creating memories, sharing kindness, and 
 
 ---
 
+## Project Demo
+
+Want to experience Somewhere in December before stepping into the website?
+
+Watch the project demonstration to explore the Christmas photo booth, anonymous post office, shared letter box, customizable Christmas tree, and the little surprises hidden throughout the experience.
+
+**YouTube Demo:** [https://youtu.be/sDw-7PPNIpg](https://youtu.be/sDw-7PPNIpg)
+
+**Live Website:** [https://somewhere-in-december26.netlify.app](https://somewhere-in-december26.netlify.app)
+
+---
+
 ## A Walk Through the Christmas Wonderland
 
 The website is designed around four interactive experiences, each inspired by a familiar Christmas tradition.
